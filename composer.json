@@ -75,12 +75,12 @@
             ]
         }
     },
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "repositories": [
         {
-            "type": "path",
-            "url": "../../ralphjsmit/packages"
+            "type": "composer",
+            "url": "https://satis.ralphjsmit.com"
         }
     ]
 }
