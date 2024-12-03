@@ -6,7 +6,7 @@
         "laravel",
         "laravel-filament-record-finder"
     ],
-    "homepage": "https://github.com/ralphjsmit/laravel-filament-record-finder",
+    "homepage": "https://github.com/Lead-2-Performance/filament-record-finder",
     "license": "MIT",
     "authors": [
         {
@@ -78,6 +78,10 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Lead-2-Performance/filament-record-finder"
+        },
         {
             "type": "vcs",
             "url": "https://github.com/Lead-2-Performance/filament-packages-plugin"
