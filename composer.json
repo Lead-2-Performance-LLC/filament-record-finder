@@ -20,7 +20,6 @@
         "anourvalar/eloquent-serialize": "^1.2",
         "filament/forms": "^3.2.92",
         "illuminate/contracts": "^10.0|^11.0",
-        "ralphjsmit/packages": "dev-main",
         "spatie/laravel-package-tools": "^1.14.0"
     },
     "require-dev": {
@@ -64,8 +63,7 @@
         "sort-packages": true,
         "allow-plugins": {
             "pestphp/pest-plugin": true,
-            "phpstan/extension-installer": true,
-            "ralphjsmit/packages": true
+            "phpstan/extension-installer": true
         }
     },
     "extra": {
@@ -81,10 +79,6 @@
         {
             "type": "vcs",
             "url": "https://github.com/Lead-2-Performance/filament-record-finder"
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/Lead-2-Performance/filament-packages-plugin"
         }
     ]
 }
